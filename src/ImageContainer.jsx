@@ -43,13 +43,14 @@ function ImageContainer(){
                 
             </div>
             {!load && (
-                <div>
+                <div className='flex'>
                 <button className=' bg-amber-300 text-black rounded p-2 w-30 text-lg m-2 active:scale-95 cursor-pointer' onClick={()=>{
                     if (index>1){
                         setIndex(index-1)
                     }        
                 }}>Prev</button>
-                <button className=' bg-amber-300 text-black rounded p-2 w-30 text-lg active:scale-95 cursor-pointer'
+                <p className='text-xl font-bold m-2'>Page {index}</p>
+                <button className=' bg-amber-300 text-black rounded p-2 w-30 text-lg m-2 active:scale-95 cursor-pointer'
                 onClick={()=>{
                     setIndex(index+1)
                 }}>Next</button>
